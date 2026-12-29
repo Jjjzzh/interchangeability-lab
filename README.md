@@ -3,20 +3,20 @@
 </p>
 
 <p align="center">
-  <a href="https://jjjzzh.github.io/interchangeability-lab/"><img src="assets/launch.svg" width="22%" alt="在线体验"></a>&nbsp;
-  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Android.apk"><img src="assets/android.svg" width="22%" alt="下载 Android 安装包"></a>&nbsp;
-  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Web.html"><img src="assets/web.svg" width="22%" alt="下载单文件 HTML"></a>&nbsp;
-  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Guide.pdf"><img src="assets/guide.svg" width="22%" alt="下载 92 页 PDF"></a>
+  <a href="https://jjjzzh.github.io/interchangeability-lab/"><img src="assets/launch.svg" width="142" alt="在线体验"></a>&nbsp;
+  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Android.apk"><img src="assets/android.svg" width="142" alt="下载 Android 安装包"></a>
+  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Web.html"><img src="assets/web.svg" width="142" alt="下载单文件 HTML"></a>&nbsp;
+  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Guide.pdf"><img src="assets/guide.svg" width="142" alt="下载 92 页 PDF"></a>
 </p>
 
 <p align="center">
-  为《互换性与技术测量基础》整理的复习工具，能查公式、看公差带图、做题和回顾错题。
+  《互换性与技术测量基础》复习工具，支持查表、作图、刷题和错题回顾。
 </p>
 <p align="center">
-  <a href="https://jjjzzh.github.io/interchangeability-lab/#library-2">公式速查</a>　·　
-  <a href="https://jjjzzh.github.io/interchangeability-lab/#practice">章节练习与模拟卷</a>　·　
-  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Print.zip">分册打印包</a>　·　
-  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest">版本与校验值</a>
+  <a href="https://jjjzzh.github.io/interchangeability-lab/#library-2">公式速查</a> · 
+  <a href="https://jjjzzh.github.io/interchangeability-lab/#practice">限时练习</a> · 
+  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest/download/StudyRoom-Print.zip">分册打印</a> · 
+  <a href="https://github.com/Jjjzzh/interchangeability-lab/releases/latest">最新版本</a>
 </p>
 
 <a href="https://jjjzzh.github.io/interchangeability-lab/"><img src="assets/preview.png" width="100%" alt="手机界面预览，展示按章节复习、孔轴配合计算和带解析的单选练习"></a>
@@ -34,7 +34,7 @@
 <p><img src="assets/desktop.png" width="100%" alt="电脑端首页，左边为导航，右侧可查看学习进度和进入模拟卷"></p>
 </details>
 
-## 试一下同一个孔配三种轴
+## 同一个孔，换三种轴会怎样？
 
 打开[孔轴配合计算器](https://jjjzzh.github.io/interchangeability-lab/#fit)，保留默认的 **φ30 H7**，把轴从 m6 切换到 g6 或 s6。对照图中两个公差带的位置，观察孔减轴的差值是否跨过零线。
 
