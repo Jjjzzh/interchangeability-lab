@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 780 306" role="img" aria-label="外螺纹套筒教学剖面。标出牙顶、螺纹工作面、倒角、内孔、肩面和其余表面的不同粗糙度要求。">
+ <defs>
+  <pattern id="finishHatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(44)"><rect width="7" height="7" fill="#e2f2f5"/><path d="M0 0V7" stroke="#7396a6"/></pattern>
+  <path id="finishMark" d="M-11 -17L0 0L16 -30H38M-7 -11H6" stroke="#037770" stroke-width="2" fill="none"/>
+ </defs>
+ <rect width="780" height="306" rx="14" fill="#f3f7fb"/>
+ <g fill="url(#finishHatch)" stroke="#183854" stroke-width="2.8" stroke-linejoin="round">
+  <path d="M197 96H380V102H402V53H465L482 70V128H197Z"/>
+  <path d="M197 210H380V204H402V253H465L482 236V178H197Z"/>
+ </g>
+ <g stroke="#183854" fill="none" stroke-width="1.2">
+  <path d="M197 103H374M197 203H374M197 96H124M197 210H124M138 96V210M482 70V35" />
+  <path d="M106 153H560" stroke-dasharray="15 4 2 4"/>
+  <path fill="#183854" d="M138 96l-4 11h8ZM138 210l-4 -11h8Z"/>
+ </g>
+ <g fill="none" stroke="#007570" stroke-width="1.9">
+  <path d="M266 96V54L239 30H147M138 131L95 72H22M474 62L510 37H721M421 128L534 104H731M402 230L363 272H206"/>
+  <path d="M508 237H720"/>
+ </g>
+ <g fill="#007570"><circle cx="266" cy="96" r="4"/><circle cx="138" cy="131" r="4"/><circle cx="474" cy="62" r="4"/><circle cx="421" cy="128" r="4"/><circle cx="402" cy="230" r="4"/></g>
+ <g fill="#183854" font-size="17" font-weight="600">
+  <text x="22" y="60">螺纹工作面　Ra 0.8</text><text x="146" y="23">牙顶　Rz 0.8</text>
+  <text x="522" y="29">倒角　Ra 1.6</text><text x="528" y="64" font-size="15" fill="#527089">2 × 45°</text>
+  <text x="539" y="95">内孔　U Ra 0.8</text><text x="594" y="128">L Ra 0.4</text>
+  <text x="212" y="264">肩面　Rz 3.2</text><text transform="translate(121 193) rotate(-90)">M20–6h</text>
+  <use href="#finishMark" x="537" y="237"/><text x="580" y="226">其余　Ra 12.5</text>
+  <text x="540" y="282" font-size="15" fill="#527089" font-weight="400">去除材料　·　单位 μm</text>
+ </g>
+</svg>

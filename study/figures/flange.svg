@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="100%" role="img" aria-label="法兰读图。端面上均布四个直径六毫米的孔和四个螺纹孔。剖面标出基准 A、B 和五项公差。">
+ <defs>
+  <pattern id="flangeHatch" width="7" height="7" patternTransform="rotate(34)" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e2f2f5"/><path d="M0 0V7" stroke="#668b9b"/></pattern>
+  <g id="flangePin" stroke="#047874" stroke-width="2" fill="#e3faf5"><circle r="11"/><path d="M-14 0H14M0 -14V14" stroke-width="1"/></g>
+  <g id="flangeThread" stroke="#af471f" fill="#fff" stroke-width="1.8"><circle r="9"/><path d="M12 0A12 12 0 1 1 0 -12" fill="none"/></g>
+ </defs>
+ <rect width="800" height="280" rx="12" fill="#f4f8fb"/>
+ <g fill="none" stroke="#1a3a54" stroke-width="2.2">
+  <circle cx="122" cy="127" r="96" fill="#fff"/><circle cx="122" cy="127" r="27"/><circle cx="122" cy="127" r="18"/>
+  <path d="M12 127H233M122 17V236" stroke-width="1.3" stroke-dasharray="11 4 2 4"/>
+  <circle cx="122" cy="127" r="69" stroke-width="1.1" stroke-dasharray="7 4"/>
+  <use href="#flangePin" x="73" y="78"/><use href="#flangePin" x="171" y="78"/><use href="#flangePin" x="73" y="176"/><use href="#flangePin" x="171" y="176"/>
+  <use href="#flangeThread" x="53" y="127"/><use href="#flangeThread" x="191" y="127"/><use href="#flangeThread" x="122" y="58"/><use href="#flangeThread" x="122" y="196"/>
+  <path d="M64 69L34 37H16M201 127H234L248 107" stroke-width="1.5"/>
+  <path fill="url(#flangeHatch)" d="M291 88H375V113H392V206H354V143H291ZM509 88H425V113H408V206H446V143H509Z"/>
+  <path fill="#fff" d="M313 88H330V143H313ZM470 88H487V143H470Z"/>
+  <path d="M400 55V201M321 49V154M479 49V154" stroke-dasharray="14 4 2 4" stroke-width="1.2"/>
+  <path d="M291 85V43M509 85V43M291 52H509M354 208V237M446 208V237M354 227H446" stroke-width="1.2"/>
+  <path d="M291 52l9 -3v6ZM509 52l-9 -3v6ZM354 227l9 -3v6ZM446 227l-9 -3v6ZM300 143l-4 9h8Z" stroke="none" fill="#17394f"/>
+  <path d="M300 151V166M291 52H273"/><rect x="288" y="166" width="24" height="23"/><rect x="249" y="40" width="24" height="24"/>
+  <path d="M453 88L532 88V71H557M509 52H534V115H557M446 227H515L536 176H557" stroke-width="1.6" stroke="#067e79"/>
+ </g>
+ <g text-anchor="middle" font-size="16" fill="#183854" font-weight="600">
+  <text x="122" y="260" fill="#047874">孔组 C · 4 × φ6</text><text x="400" y="260">轴向剖视</text>
+  <text x="300" y="184">A</text><text x="261" y="58">B</text>
+  <text x="400" y="44">φ50</text><text x="400" y="220">φ26</text>
+  <g fill="#fff"><circle cx="20" cy="37" r="13" fill="#047874"/><text x="20" y="43">5</text><circle cx="250" cy="101" r="13" fill="#af471f"/><text x="250" y="107">1</text></g>
+ </g>
+ <g fill="#183854" font-size="16" font-weight="600">
+  <text x="548" y="35" fill="#ad451f">1　4 × M6　位置度 φ0.05 Ⓟ</text>
+  <text x="563" y="77">3　上端面　∥ 0.015　A</text>
+  <text x="563" y="121">2　外圆轴线　⊥ φ0.012　A</text>
+  <text x="563" y="182">4　同轴度　φ0.015　B</text>
+  <text x="554" y="228" fill="#047874">5　4 × φ6　位置度 φ0.2 Ⓜ</text>
+  <text x="554" y="257" font-weight="400" fill="#506e81">公差要求见下表　·　单位 mm</text>
+ </g>
+</svg>

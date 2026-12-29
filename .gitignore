@@ -1,0 +1,42 @@
+# Local originals and scratch space
+/course/
+/output/
+/tmp/
+/.work/
+/dist/
+.env
+.env.*
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ruff_cache/
+.pytest_cache/
+
+# Local Android toolchain, keys and packages
+/android/jdk/
+/android/tools/
+/android/platform/
+/android/out/
+/android/private/
+/android/*.zip
+*.jks
+*.keystore
+*.p12
+*.pass
+*.pem
+*.key
+*.apk
+*.aab
+*.idsig
+local.properties
+
+# Distribute built books through Releases only
+*.zip
+*.pdf
+*.ppt
+*.pptx

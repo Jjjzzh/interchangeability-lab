@@ -1,0 +1,14 @@
+{
+  "name": "interchangeability-lab",
+  "version": "1.0.1",
+  "description": "互换性研习室 · 互换性与技术测量基础",
+  "private": true,
+  "scripts": {
+    "test": "node tests/reader.cjs",
+    "print": "node tools/print.cjs",
+    "test:apk": "node tests/offline.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

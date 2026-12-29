@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 800 321" role="img" aria-label="带锥孔零件的五处几何公差改错。左侧剖面标出端面基准 A 和孔轴线基准 B，右侧给出修正要点。">
+ <defs>
+  <pattern id="corrHatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(37)"><rect width="7" height="7" fill="#e1f0f6"/><path d="M0 0V7" stroke="#628393"/></pattern>
+  <marker id="corrTip" viewBox="0 0 10 7" refX="10" refY="3.5" markerWidth="7" markerHeight="6" orient="auto-start-reverse"><path d="M0 0V7L10 3.5Z" fill="#086f6e"/></marker>
+ </defs>
+ <rect width="800" height="321" rx="12" fill="#f5f8fa"/>
+ <g stroke="#17384f" stroke-width="2.8" fill="url(#corrHatch)">
+  <path d="M117 62H334V92L210 125H117Z"/>
+  <path d="M117 256H334V226L210 193H117Z"/>
+ </g>
+ <g fill="none" stroke="#17384f" stroke-width="1.5">
+  <path d="M59 159H381" stroke-dasharray="12 4 2 4"/>
+  <path d="M117 125H61M117 193H61M77 125V193M77 193V210M117 256V286"/>
+  <path d="M77 125l-3 9h6ZM77 193l-3 -9h6ZM77 193l-4 9h8ZM117 264l-10 -4v8Z" fill="#17384f"/>
+  <rect x="64" y="210" width="26" height="23"/><rect x="61" y="274" width="26" height="24"/><path d="M107 264H74V274"/>
+ </g>
+ <g stroke="#086f6e" stroke-width="1.9" fill="none" marker-end="url(#corrTip)">
+  <path d="M35 94H77V124"/><path d="M161 29H181V62"/><path d="M369 167H292L279 107"/><path d="M370 248H334"/><path d="M210 292H240V256"/>
+ </g>
+ <g fill="#087874">
+  <circle cx="35" cy="94" r="14"/><circle cx="153" cy="29" r="14"/><circle cx="369" cy="167" r="14"/><circle cx="370" cy="248" r="14"/><circle cx="204" cy="292" r="14"/>
+ </g>
+ <g text-anchor="middle" fill="#fff" font-weight="600" font-size="17">
+  <text x="35" y="100">1</text><text x="153" y="35">2</text><text x="369" y="173">3</text><text x="370" y="254">4</text><text x="204" y="298">5</text>
+  <g fill="#15304b"><text x="74" y="292">A</text><text x="77" y="227">B</text><text transform="translate(67 159) rotate(-90)">φ15</text><text x="285" y="49">φ40</text></g>
+ </g>
+ <path d="M402 19V302M424 70H779M424 121H779M424 198H779M424 257H779" stroke="#c4d6df"/>
+ <g font-size="17" fill="#183854" font-weight="600">
+  <text x="426" y="30">1　孔轴线</text><text x="454" y="55" font-weight="400">直线度 φ0.02　垂直度 φ0.05 对 A</text>
+  <text x="426" y="103">2　外圆柱面　圆柱度 0.018</text>
+  <text x="426" y="148">3　锥面与母线</text><text x="454" y="171" font-size="16" font-weight="400">圆度 0.018　直线度 0.03　圆跳动 0.05 对 B</text>
+  <text x="426" y="220">4　右端面</text><text x="454" y="244" font-weight="400">平面度 0.03　平行度 0.05 对 A</text>
+  <text x="426" y="288">5　外圆　径向圆跳动 0.02 对 B</text>
+ </g>
+</svg>

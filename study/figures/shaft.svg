@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 800 334" role="img" aria-label="阶梯轴键槽示意。小端轴线为 B，大端轴线为 A。标出圆柱度、圆跳动、对称度及各处粗糙度。">
+ <defs>
+  <marker id="shaftTip" viewBox="0 0 12 8" refX="12" refY="4" markerWidth="8" markerHeight="6" orient="auto-start-reverse"><path d="M0 0V8L12 4Z" fill="#0d666c"/></marker>
+  <pattern id="shaftHatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(38)"><rect width="8" height="8" fill="#e0f1f6"/><path d="M0 0V8" stroke="#577e92"/></pattern>
+ </defs>
+ <rect width="800" height="334" rx="12" fill="#f5f8fb"/>
+ <g stroke="#123956" stroke-width="2.8" fill="white" stroke-linejoin="round">
+  <path d="M92 126H268V94H537V240H268V208H92Z"/><path d="M268 126V208"/>
+  <rect x="327" y="149" width="160" height="36" rx="18"/>
+  <path fill="url(#shaftHatch)" d="M751 149A73 73 0 1 0 751 185H723V149Z"/>
+ </g>
+ <g fill="none" stroke="#416884" stroke-width="1.4">
+  <path d="M58 167H578M591 167H773M680 78V255" stroke-dasharray="13 4 2 4"/>
+  <path d="M723 149H784M723 185H784M774 149V185M92 126H40M92 208H40M54 126V208M537 94H577M537 240H577M568 94V240M54 208V230M568 240V257"/>
+  <path fill="#16354d" d="M774 149l-4 10h8ZM774 185l-4 -10h8ZM54 126l-4 10h8ZM54 208l-4 -10h8ZM54 208l-5 10h10ZM568 94l-4 10h8ZM568 240l-4 -10h8ZM568 240l-5 10h10Z"/>
+  <rect x="41" y="230" width="26" height="25"/><rect x="555" y="257" width="26" height="25"/>
+ </g>
+ <g fill="none" stroke="#0d666c" stroke-width="1.8" marker-end="url(#shaftTip)">
+  <path d="M55 54H126V126"/><path d="M294 54H348V94"/><path d="M131 259H245V221H268"/><path d="M595 54V65H774V149"/>
+ </g>
+ <g fill="#fff" stroke="#0d666c" stroke-width="1.6">
+  <path d="M49 25H166V54H49ZM82 25V54M277 25H417V54H277ZM310 25V54M386 25V54M91 259H231V288H91ZM124 259V288M201 259V288M524 25H664V54H524ZM557 25V54M632 25V54"/>
+  <path d="M55 51L66 28M68 51L79 28M285 48L302 31L294 34M302 31L299 39M99 282L116 265L108 268M116 265L113 273M530 40H551M534 34H547M534 46H547" fill="none" stroke-width="2"/>
+  <circle cx="67" cy="39.5" r="7" fill="none"/>
+ </g>
+ <g fill="#183854" font-size="17" font-weight="600" text-anchor="middle">
+  <text x="123" y="46">0.006</text><text x="348" y="46">0.03</text><text x="402" y="46">B</text>
+  <text x="594" y="46">0.02</text><text x="648" y="46">A</text>
+  <text x="163" y="280">0.05</text><text x="216" y="280">B</text>
+  <text x="54" y="249">B</text><text x="568" y="276">A</text><text transform="translate(40 167) rotate(-90)">φ30 Ⓔ</text><text transform="translate(557 167) rotate(-90)">φ50</text>
+ </g>
+ <g font-size="16" fill="#007570" font-weight="600">
+  <path d="M142 113H152L159 126L171 103H250M406 81H415L422 94L434 71H524M717 135H726L733 149L747 123H763" stroke="#08756f" stroke-width="1.7" fill="none"/>
+  <text x="167" y="99">Ra max 0.8</text><text x="437" y="67">Ra max 1.6</text><text x="699" y="114">Ra 3.2</text>
+  <text x="310" y="280" fill="#173854">其余表面　Ra 6.3</text><text x="604" y="280" fill="#173854">键槽剖面</text>
+ </g>
+ <text x="400" y="316" font-size="15" fill="#516b80" text-anchor="middle">小端轴线 B 控制两处圆跳动　·　大端轴线 A 用于键槽对称度</text>
+</svg>
